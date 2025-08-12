@@ -20,10 +20,14 @@ A user-friendly Streamlit web app is also developed for real-time heart disease 
 
 ## Setup Instructions
 
-1. **Clone the repository**  
-   ```bash
-   git clone https://github.com/yourusername/yourrepo.git
-   cd yourrepo
+## How to Get the Code
+
+To clone this repository to your local machine, run the following commands in your terminal or Git Bash:
+
+```bash
+git clone https://github.com/martinmelad1/heart-disease-prediction.git
+cd heart-disease-prediction
+
 
 2.python -m venv venv
 source venv/bin/activate  # On Windows: venv\Scripts\activate
